@@ -1,0 +1,57 @@
+{
+  "name": "01-M - Kartu Mahasiswa",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "4fefdf41-73e6-4659-8d18-e5d252c38595",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "{\n  \"nim\": \"010\",\n  \"nama\": \"Rina\",\n  \"jurusan\": \"Informatika\"\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        224,
+        0
+      ],
+      "id": "60859b26-25f7-4fbd-a5fe-d0becd551aa4",
+      "name": "Edit Fields"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "7b12b3dd-7e90-4a01-aa42-3eab43eb32b0",
+  "meta": {
+    "instanceId": "2eaebd0db69ab5752524e6f8b6e587cdce65404174750bb9d1b3d23f6fe6af28"
+  },
+  "nodeGroups": [],
+  "id": "byXYcPHdFUj5DvOJ",
+  "tags": []
+}
