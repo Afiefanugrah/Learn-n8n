@@ -8,7 +8,7 @@ Status yang tersedia adalah Belum, Berjalan, Ulang dan Selesai. Baca per baris d
 
 | Modul | Topik | T | M | S | H | P |
 |---|---|---|---|---|---|---|
-| 01 | Fundamental — Editor dan eksekusi | Selesai | Selesai | Belum | Belum | Belum |
+| 01 | Fundamental — Editor dan eksekusi | Selesai | Selesai | Selesai | Belum | Belum |
 | 02 | Fundamental — Transformasi data | Belum | Belum | Belum | Belum | Belum |
 | 03 | Dasar — Desain alur | Belum | Belum | Belum | Belum | Belum |
 | 04 | Menengah — Integrasi HTTP | Belum | Belum | Belum | Belum | Belum |

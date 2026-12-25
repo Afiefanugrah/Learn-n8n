@@ -2,13 +2,13 @@
 
 ## Posisi terakhir
 
-- ID berikutnya — 01-S
-- Langkah berikutnya — Latihan membaca git log sebelum 01-S. Workflow sudah tersimpan di GitHub.
-- Pertanyaan tertunda — Jika membuat satu commit baru di branch belajar tanpa push, penanda mana yang berpindah dan mana yang tetap?
+- ID berikutnya — 01-H
+- Langkah berikutnya — Peserta melakukan staging dua file latihan 01-S dan membandingkan diff biasa dengan diff --cached sebelum commit.
+- Pertanyaan tertunda — File mana yang muncul di git diff --cached --stat setelah staging dua file latihan 01-S?
 - Materi dikuasai — Filter dan map, risiko pesanan ganda saat retry setelah timeout, pasangan NIM dan ID seminar sebagai kunci duplikasi.
 - Kelemahan — Perlu membedakan duplikasi data dari kerusakan database dan memahami batas retry.
-- Nilai dan bukti — A00 selesai dengan bantuan. 01-M lulus 85/100 dengan pendampingan. Dua keluaran peserta ada di [rancangan](latihan/01-M/rancangan.md).
-- Petunjuk terakhir — Satu langkah dapat mengisi tiga properti. Gunakan NIM tetap untuk 01-M.
+- Nilai dan bukti — A00 selesai dengan bantuan. [01-M](latihan/01-M/rancangan.md) lulus 85/100. [01-S](latihan/01-S/rancangan.md) lulus 100/100 dengan pendampingan pada Split Out.
+- Petunjuk terakhir — Gunakan nim dan nama langsung dari $json tanpa indeks. Keluarkan hanya label.
 
 ## Pengulangan
 
@@ -60,3 +60,20 @@
 | 2026-12-25 | Git 01-M staging | git diff --cached --name-status menunjukkan hanya latihan/01-M/workflow.json | Staging selektif berhasil | Tunggu commit peserta. |
 | 2026-12-25 | Git 01-M commit | ebd2f3d menambahkan workflow.json saja. Hash HEAD dan branch GitHub cocok | Terverifikasi | Baca git log dan bedakan perubahan lokal dari commit. |
 | 2026-12-25 | Git 01-M log | Peserta menampilkan tiga commit. Branch belajar dua commit di depan main. | Perintah berhasil | Prediksi posisi penanda setelah commit lokal tanpa push. |
+| 2026-12-25 | Git 01-M | Branch sempat ahead 1 lalu sejajar dengan origin di 698a217. Commit mencakup PROGRESS.md dan .gitignore. | Sinkron menurut referensi lokal | Cek git diff --cached --stat sebelum commit. |
+| 2026-12-25 | 01-S | Label dari 001 Rina, 002 Andi dan 010 Siti. Satu label per item. | Menunggu rancangan | Jaga nol awal dan jumlah item. |
+| 2026-12-26 | 01-S rancangan | Siapkan, pisahkan, bentuk label. Prediksi 3 → 3 tepat untuk transformasi. | Belum diuji | Perjelas bentuk awal dan sertakan pemicu manual. |
+| 2026-12-26 | 01-S persiapan | Peserta melaporkan sudah memasukkan nama di 01-S | Output belum diperiksa | Cek jumlah item sebelum memilih Split Out. |
+| 2026-12-26 | 01-S data awal | Satu item berisi array tiga mahasiswa | Struktur benar, NIM Siti 003 seharusnya 010 | Tunggu output Split Out. |
+| 2026-12-26 | 01-S Split Out | Mencoba membuat Label memakai indeks 0 hingga 2 di Split Out | Belum sesuai, output belum diperiksa | Pisahkan tugas pemecahan array dan pemformatan label. |
+| 2026-12-26 | 01-S indeks | Peserta menanyakan akses indeks 1 dan 2 | Klarifikasi | Indeks memilih satu mahasiswa sebelum pemisahan. Split Out memproses seluruh array dan menjaga pasangan NIM dan nama. Tunggu output. |
+| 2026-12-26 | 01-S uji Split Out | Node mencari field bernama 001 Rina | Belum berhasil | Ganti isi Fields To Split Out ke teks tetap mahasiswa dan jalankan ulang. Tunggu output. |
+| 2026-12-26 | 01-S uji kedua | Ekspresi dibaca utuh sebagai nama field | Belum berhasil | Hapus seluruh isi kotak, ketik mahasiswa saja, lalu uji ulang. |
+| 2026-12-26 | 01-S Split Out berhasil | JSON peserta berisi 001 Rina, 002 Andi, 010 Siti | Tiga item sesuai | Lanjut Edit Fields untuk label. |
+| 2026-12-26 | 01-S label | Peserta menjelaskan Name dan Value. Tiga nilai label tepat. | Kapitalisasi perlu koreksi, sifat dinamis belum diuji | Uji perubahan data sumber. |
+| 2026-12-26 | 01-S uji dinamis | Peserta melaporkan perubahan Andi menjadi Bima diteruskan ke hasil akhir | Uji nama berhasil menurut peserta | Konfirmasi nama properti huruf kecil. |
+| 2026-12-26 | 01-S empat item | JSON menunjukkan 001 Rina, 002 Bima, 010 Siti, 011 Dewi | Empat nilai benar, key masih Label | Periksa Name pada node terakhir dan uji ulang. |
+| 2026-12-26 | 01-S refleksi | Menjelaskan Split Out dan pemrosesan tanpa indeks tetap dengan benar | Pemahaman 20/20, rancangan 20/20, pengujian 20/20, refleksi 10/10. Fungsi dan total menunggu hasil terbaru. | Pendampingan saat konfigurasi Split Out. Minta item Dewi saja. |
+| 2026-12-26 | 01-S akhir | Peserta mengirim {"label":"011 - Dewi"} sesuai spesifikasi | Pemahaman 20, rancangan 20, fungsi 30, pengujian 20, refleksi 10. Lulus 100/100 | Kuat pada transformasi dinamis. Periksa kapitalisasi sejak uji pertama. Ekspor dan Git tertunda. |
+| 2026-12-26 | 01-S ekspor | workflow.json valid, empat node terhubung, empat mahasiswa dan ekspresi label sesuai | Pemeriksaan berkas tanpa eksekusi ulang | Ada baris pemetaan kosong tambahan. Lanjut git diff. |
+| 2026-12-26 | Git 01-S | Peserta mengirim diff TASKS.md dan ringkasan dua file terlacak | Sesuai | Bandingkan perubahan lokal dan staging. |

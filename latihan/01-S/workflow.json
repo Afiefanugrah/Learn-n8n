@@ -1,0 +1,127 @@
+{
+  "name": "01-S - Label Mahasiswa",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "9d0b57df-0c44-4228-892f-38447d48334f",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "mahasiswa",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1.1,
+      "position": [
+        448,
+        0
+      ],
+      "id": "9b4b24c6-0744-4f58-a03a-1c391d7e0caf",
+      "name": "Split Out",
+      "alwaysOutputData": false,
+      "executeOnce": false,
+      "retryOnFail": false
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "f143c605-6ec6-4cdc-a909-440e7a999fcc",
+              "name": "label",
+              "value": "={{ $json.nim }} - {{ $json.nama }}",
+              "type": "string"
+            },
+            {
+              "id": "ecc74742-55c9-4095-af17-b7ca14cd4d92",
+              "name": "",
+              "value": "",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        672,
+        0
+      ],
+      "id": "e267c4b0-d392-45bc-89e4-70c1408401a4",
+      "name": "Edit Fields1"
+    },
+    {
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "{\n  \"mahasiswa\": [\n    {\n      \"nim\": \"001\",\n      \"nama\": \"Rina\"\n    },\n    {\n      \"nim\": \"002\",\n      \"nama\": \"Bima\"\n    },\n    {\n      \"nim\": \"010\",\n      \"nama\": \"Siti\"\n    },\n    {\n      \"nim\": \"011\",\n      \"nama\": \"Dewi\"\n    }\n  ]\n}\n",
+        "options": {
+          "dotNotation": true
+        }
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        224,
+        0
+      ],
+      "id": "d200470e-3f4d-478e-85ec-747b3ef1d345",
+      "name": "Input Data"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Input Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split Out": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Input Data": {
+      "main": [
+        [
+          {
+            "node": "Split Out",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "c8c3654b-6632-42b5-b6b7-1ff4dd9bdb27",
+  "meta": {
+    "instanceId": "2eaebd0db69ab5752524e6f8b6e587cdce65404174750bb9d1b3d23f6fe6af28"
+  },
+  "nodeGroups": [],
+  "id": "lWdHcFEpf7XjLE1w",
+  "tags": []
+}
