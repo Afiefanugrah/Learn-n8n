@@ -3,8 +3,8 @@
 ## Posisi terakhir
 
 - ID berikutnya — 01-H
-- Langkah berikutnya — Peserta melakukan staging dua file latihan 01-S dan membandingkan diff biasa dengan diff --cached sebelum commit.
-- Pertanyaan tertunda — File mana yang muncul di git diff --cached --stat setelah staging dua file latihan 01-S?
+- Langkah berikutnya — Verifikasi sinkronisasi branch belajar sebelum latihan 01-H.
+- Pertanyaan tertunda — Apa hasil git status -sb setelah push?
 - Materi dikuasai — Filter dan map, risiko pesanan ganda saat retry setelah timeout, pasangan NIM dan ID seminar sebagai kunci duplikasi.
 - Kelemahan — Perlu membedakan duplikasi data dari kerusakan database dan memahami batas retry.
 - Nilai dan bukti — A00 selesai dengan bantuan. [01-M](latihan/01-M/rancangan.md) lulus 85/100. [01-S](latihan/01-S/rancangan.md) lulus 100/100 dengan pendampingan pada Split Out.
@@ -77,3 +77,5 @@
 | 2026-12-26 | 01-S akhir | Peserta mengirim {"label":"011 - Dewi"} sesuai spesifikasi | Pemahaman 20, rancangan 20, fungsi 30, pengujian 20, refleksi 10. Lulus 100/100 | Kuat pada transformasi dinamis. Periksa kapitalisasi sejak uji pertama. Ekspor dan Git tertunda. |
 | 2026-12-26 | 01-S ekspor | workflow.json valid, empat node terhubung, empat mahasiswa dan ekspresi label sesuai | Pemeriksaan berkas tanpa eksekusi ulang | Ada baris pemetaan kosong tambahan. Lanjut git diff. |
 | 2026-12-26 | Git 01-S | Peserta mengirim diff TASKS.md dan ringkasan dua file terlacak | Sesuai | Bandingkan perubahan lokal dan staging. |
+| 2026-12-26 | Git 01-S staging | Empat file siap di-commit. Diff biasa kosong sebelum catatan ini ditambahkan. | Staging terverifikasi | Jalankan git add PROGRESS.md lagi agar catatan terbaru ikut tersimpan. |
+| 2026-12-26 | Git 01-S commit | Commit 86e9d3c memuat empat berkas. Status ahead 1 dan PROGRESS.md masih berubah. | Commit lokal berhasil | Simpan catatan tersisa dalam commit dokumentasi, lalu push kedua commit. |
