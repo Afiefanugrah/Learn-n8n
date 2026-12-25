@@ -2,13 +2,13 @@
 
 ## Posisi terakhir
 
-- ID berikutnya — A00
-- Langkah berikutnya — Ajukan soal diagnostik pertama dari [materi awal](materi/awal.md).
+- ID berikutnya — 01-S
+- Langkah berikutnya — Arsipkan ekspor workflow 01-M jika tersedia, lalu bentuk label dari dua kolom untuk tiga mahasiswa.
 - Pertanyaan tertunda — Belum ada.
-- Materi dikuasai — Belum dinilai.
-- Kelemahan — Belum teridentifikasi.
-- Nilai dan bukti — Belum ada.
-- Petunjuk terakhir — Belum ada.
+- Materi dikuasai — Filter dan map, risiko pesanan ganda saat retry setelah timeout, pasangan NIM dan ID seminar sebagai kunci duplikasi.
+- Kelemahan — Perlu membedakan duplikasi data dari kerusakan database dan memahami batas retry.
+- Nilai dan bukti — A00 selesai dengan bantuan. 01-M lulus 85/100 dengan pendampingan. Dua keluaran peserta ada di [rancangan](latihan/01-M/rancangan.md).
+- Petunjuk terakhir — Satu langkah dapat mengisi tiga properti. Gunakan NIM tetap untuk 01-M.
 
 ## Pengulangan
 
@@ -19,3 +19,40 @@
 
 | Tanggal WIB | ID dan upaya | Materi, respons dan bukti | Nilai per aspek dan total | Umpan balik, petunjuk dan tindak lanjut |
 |---|---|---|---|---|
+| 2026-12-25 | A00 soal 1 | Seleksi ID pengguna aktif, menunggu jawaban | Belum dinilai | Belum ada petunjuk |
+| 2026-12-25 | A00 soal 1 upaya 1 | users.map(user => user.id) menghasilkan [1, 2] | Perlu ulasan | Cek status sebelum mengambil ID. Tunggu revisi. |
+| 2026-12-25 | A00 soal 1 upaya 2 | semuaIdAktif berisi [1], console.log(idAktif) memicu ReferenceError | Dengan bantuan | Tunggu koreksi baris terakhir. |
+| 2026-12-25 | A00 soal 1 upaya 3 | console.log(semuaIdAktif) mencetak [1] tanpa error | Selesai dengan bantuan | Lanjut soal 2 tentang timeout API. |
+| 2026-12-25 | A00 soal 2 upaya 1 | Usul cek penyebab, retry saat gangguan jaringan dan beri tahu pelanggan saat server mati | Perlu ulasan | Pertimbangkan respons hilang setelah pesanan tersimpan. |
+| 2026-12-25 | A00 soal 2 upaya 2 | Mengenali duplikasi, risiko tagihan atau pengiriman berlebih dan kerugian toko | Selesai dengan bantuan | Luruskan dampak duplikasi dan batas retry. Lanjut soal 3. |
+| 2026-12-25 | A00 soal 3 upaya 1 | Memilih NIM sebagai pengenal, nama teks, jurusan enum dan tanggal date | Sebagian benar | Belum menyusun urutan proses. Uji aturan NIM berulang lintas hari. |
+| 2026-12-25 | A00 soal 3 upaya 2 | Mempertahankan pendaftaran pertama, mengusulkan cek tiga kolom dan formulir tanpa NIM | Sebagian benar | Perjelas sumber NIM dan gunakan NIM sebagai kunci rekap tanpa menghapus data asli. |
+| 2026-12-25 | A00 soal 3 upaya 3 | Memilih NIM saja dan mempertahankan entri pertama meski nama atau jurusan berbeda | Aturan duplikasi benar dengan bantuan | Usul menghapus entri baru. Disarankan mengecualikannya dari laporan saja. Tunggu alur lengkap. |
+| 2026-12-25 | A00 soal 3 upaya 4 | Menghubungkan siswa dan seminar lewat tabel kehadiran | Relasi tepat, alur belum lengkap | Bedakan pendaftaran dan kehadiran. Minta proses pertama sebelum rekap dan pengiriman ke Telegram. |
+| 2026-12-25 | A00 soal 3 upaya 5 | Jadwal 17.00 WIB memicu pembacaan Google Sheets | Pemicu dan sumber tepat | Lanjut menentukan kondisi penyaringan seminar. |
+| 2026-12-25 | A00 soal 3 upaya 6 | Memilih ID seminar 1 | Kondisi tepat | Baris yang lolos milik Budi, Andi dan Rina. Lanjut urutan pemeriksaan NIM dan tanggal. |
+| 2026-12-25 | A00 soal 3 upaya 7 | Memilih A lalu B tanpa alasan | Perlu ulasan | Periksa apakah riwayat Budi masih tersedia untuk B. |
+| 2026-12-25 | A00 soal 3 upaya 8 | Membedakan seminar dengan ID, tetapi mensyaratkan tanggal sama untuk duplikasi | Perlu ulasan | Uji B lalu A dengan pendaftaran lintas hari. |
+| 2026-12-25 | A00 soal 3 upaya 9 | Mengoreksi asumsi pendaftaran satu hari dan memilih pasangan NIM dan ID seminar | Kunci tepat | Tunggu daftar pendaftar baru 25 Desember. |
+| 2026-12-25 | A00 soal 3 refleksi | Menjelaskan pemecahan proses, pengujian dan perbaikan alur data | Prinsip dipahami, simulasi belum dijawab | Pisahkan tugas sampai input, tanggung jawab dan output jelas. Tunggu nama dan jumlah pendaftar baru. |
+| 2026-12-25 | A00 soal 3 upaya 10 | Input 4, setelah deduplikasi 1 (Budi), setelah filter 2 (Andi dan Rina) | Hasil akhir benar, output antara perlu koreksi | Bedakan baris yang dikeluarkan dan yang diteruskan. |
+| 2026-12-25 | A00 soal 3 klarifikasi | Peserta menjelaskan total setelah deduplikasi 3 item, satu item adalah duplikat | Simulasi benar, 4 → 3 → 2 | Lanjut rekap per jurusan. |
+| 2026-12-25 | A00 soal 3 rekap | Memilih data A karena sudah unik dan mencakup semua tanggal pendaftaran | Benar secara mandiri | Lanjut pembagian tugas cabang. |
+| 2026-12-25 | A00 soal 3 percabangan | A seluruh pendaftar dan per jurusan, B hari ini dengan rincian jurusan opsional | Pembagian tepat | Perjelas agregasi, lalu susun satu pesan Telegram. |
+| 2026-12-25 | A00 soal 3 akhir | Usul menggabungkan dua hasil ke array dan memilih data laporan | Dengan bantuan | Mentor menjelaskan satu item pesan Telegram. Rancangan konseptual, belum diuji. |
+| 2026-12-25 | 01-T | Teori trigger, node, execution dan item dengan contoh inventaris | Belum dinilai | Tunggu contoh peserta. |
+| 2026-12-25 | 01-T upaya 1 | Memahami satu kali eksekusi dan pemeriksaan seluruh input filter stok | Sebagian benar | Perjelas satuan data dan prediksi keluaran pada contoh absensi. |
+| 2026-12-25 | 01-T absensi | 1 execution, 7 masuk dan diperiksa, 3 tidak lolos, 4 keluar | 5 dari 5 angka tepat | Penjelasan satu item belum diberikan. Lanjut contoh JSON. |
+| 2026-12-25 | 01-T JSON | Menghubungkan tiga properti dengan satu record dan NIM lintas tabel | Analogi record tepat, alasan teknis perlu diperjelas | Uji dua baris dengan NIM sama. |
+| 2026-12-25 | 01-T.4 | Menjawab 2 item dan mengusulkan tabel mahasiswa, seminar, kehadiran | Jumlah benar, masih mengelompokkan kolom sebagai item | Latih membaca baris kedua dari tabel kehadiran. |
+| 2026-12-25 | 01-T.4 JSON | Mengisi nim "002", id_seminar 1, hadir true | Struktur dan tipe benar, ketiga nilai belum sesuai | Tunggu revisi item kedua. |
+| 2026-12-25 | 01-T.4 klarifikasi | Peserta mengira boleh membuat contoh bebas | Contoh JSON valid. Pemetaan dari sumber belum diuji | Tampilkan baris sumber langsung di soal. |
+| 2026-12-25 | 01-T.4 data terikat | JSON sama persis dengan sumber, termasuk tipe dan nol awal | Teori selesai | Lanjut praktik 01-M. |
+| 2026-12-25 | 01-M | Kartu mahasiswa, satu item dengan tiga kolom. Uji juga NIM "010". | Belum dinilai | Tunggu rancangan sebelum membuka editor. |
+| 2026-12-25 | 01-M rancangan | Peserta mengusulkan NIM otomatis dan langkah terpisah untuk nama dan jurusan | Target keluaran benar, praktik belum diuji | Pisahkan pemicu dari pengisian data. Tunda penomoran otomatis. |
+| 2026-12-25 | 01-M editor | Peserta mengonfirmasi dashboard terbuka | Menunggu hasil uji | Buat workflow 01-M Kartu Mahasiswa dan uji Manual Trigger saja. |
+| 2026-12-25 | 01-M pemicu | Peserta melaporkan output Manual Trigger berupa [{}] | Sesuai, satu item kosong | Lanjut Edit Fields, uji NIM "001". |
+| 2026-12-25 | 01-M uji 1 | JSON peserta cocok dengan satu kartu Rina, NIM "001", Informatika | Fungsi 30/30, total tertunda | Uji "010" lalu refleksi. |
+| 2026-12-25 | 01-M uji 2 | Satu item, hanya NIM berubah menjadi "010". Kedua output tercatat di latihan/01-M/rancangan.md | Fungsi 30/30, pengujian 20/20 | Tunggu refleksi sebelum nilai akhir. |
+| 2026-12-25 | 01-M refleksi | Menjelaskan satu item kosong menjadi satu item dengan tiga properti | Alur benar, rancangan 20/20 | Tunggu alasan penggunaan String untuk NIM. |
+| 2026-12-25 | 01-M akhir | NIM dikenali sebagai identitas. Belum memprediksi hilangnya nol awal atau menjelaskan hasil perubahan 001 ke 010. | Pemahaman 10/20, rancangan 20/20, fungsi 30/30, pengujian 20/20, refleksi 5/10. Lulus 85/100 | Mentor memverifikasi Number("010") menghasilkan 10. Bedakan format dan keunikan. Lanjut 01-S. |
