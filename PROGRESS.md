@@ -3,8 +3,8 @@
 ## Posisi terakhir
 
 - ID berikutnya — 01-S
-- Langkah berikutnya — Arsipkan ekspor workflow 01-M jika tersedia, lalu bentuk label dari dua kolom untuk tiga mahasiswa.
-- Pertanyaan tertunda — Belum ada.
+- Langkah berikutnya — Latihan membaca git log sebelum 01-S. Workflow sudah tersimpan di GitHub.
+- Pertanyaan tertunda — Jika membuat satu commit baru di branch belajar tanpa push, penanda mana yang berpindah dan mana yang tetap?
 - Materi dikuasai — Filter dan map, risiko pesanan ganda saat retry setelah timeout, pasangan NIM dan ID seminar sebagai kunci duplikasi.
 - Kelemahan — Perlu membedakan duplikasi data dari kerusakan database dan memahami batas retry.
 - Nilai dan bukti — A00 selesai dengan bantuan. 01-M lulus 85/100 dengan pendampingan. Dua keluaran peserta ada di [rancangan](latihan/01-M/rancangan.md).
@@ -56,3 +56,7 @@
 | 2026-12-25 | 01-M uji 2 | Satu item, hanya NIM berubah menjadi "010". Kedua output tercatat di latihan/01-M/rancangan.md | Fungsi 30/30, pengujian 20/20 | Tunggu refleksi sebelum nilai akhir. |
 | 2026-12-25 | 01-M refleksi | Menjelaskan satu item kosong menjadi satu item dengan tiga properti | Alur benar, rancangan 20/20 | Tunggu alasan penggunaan String untuk NIM. |
 | 2026-12-25 | 01-M akhir | NIM dikenali sebagai identitas. Belum memprediksi hilangnya nol awal atau menjelaskan hasil perubahan 001 ke 010. | Pemahaman 10/20, rancangan 20/20, fungsi 30/30, pengujian 20/20, refleksi 5/10. Lulus 85/100 | Mentor memverifikasi Number("010") menghasilkan 10. Bedakan format dan keunikan. Lanjut 01-S. |
+| 2026-12-25 | Git 01-M | Peserta menjalankan git status. Ekspor workflow.json belum dilacak dan .gitignore berubah | Praktik berjalan | Tunggu hasil staging selektif. |
+| 2026-12-25 | Git 01-M staging | git diff --cached --name-status menunjukkan hanya latihan/01-M/workflow.json | Staging selektif berhasil | Tunggu commit peserta. |
+| 2026-12-25 | Git 01-M commit | ebd2f3d menambahkan workflow.json saja. Hash HEAD dan branch GitHub cocok | Terverifikasi | Baca git log dan bedakan perubahan lokal dari commit. |
+| 2026-12-25 | Git 01-M log | Peserta menampilkan tiga commit. Branch belajar dua commit di depan main. | Perintah berhasil | Prediksi posisi penanda setelah commit lokal tanpa push. |
