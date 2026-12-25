@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.n8n/
+node_modules/
+*.sqlite*
+*.pem
+*.key
+credentials*.json
+*.log
+pribadi/
